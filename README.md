@@ -1,6 +1,7 @@
 # Análise de Vendas Para Loja de E-commerce
 
 1. Definição do Problema de Negócio
+   
 1.1. O Problema de Negócio
 
 Nossa loja de e-commerce está em fase de crescimento, registrando um volume cada vez maior de transações diárias. No entanto, essa grande quantidade de dados de vendas, em seu estado bruto, é como um baú de tesouro trancado: sabemos que há valor ali, mas não conseguimos acessá-lo.
